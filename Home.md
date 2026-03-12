@@ -47,4 +47,4 @@ The only additions are reference lookup tables (FIPS-to-ISO code mappings, entit
 
 ## Citation
 
-> Milkovich, M. (2026). *CIA World Factbooks Archive 1990-2025* [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.18884613
+> Milkovich, M. (2026). *CIA World Factbooks Archive 1990-2025* [Dataset]. Zenodo. https://doi.org/10.5281/zenodo..18972121
