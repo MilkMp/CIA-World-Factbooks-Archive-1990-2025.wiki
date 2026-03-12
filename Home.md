@@ -20,7 +20,7 @@ An interactive web application for exploring this archive is available at **[wor
 | **Field name variants** | 1,132 mapped to 416 canonical names |
 | **Database size** | ~656 MB (SQLite with FTS5 index) |
 | **License** | MIT (code) / Public Domain (data) |
-| **DOI** | [10.5281/zenodo.18884613](https://doi.org/10.5281/zenodo.18884613) |
+| **DOI** | [10.5281/zenodo.18972121](https://doi.org/10.5281/zenodo..18972121) |
 
 ---
 
